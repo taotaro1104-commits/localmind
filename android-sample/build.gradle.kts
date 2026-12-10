@@ -2,7 +2,7 @@
 // ここで Kotlin Gradle プラグインを明示して固定する（依存の更新は Dependabot が提案する）。
 buildscript {
     repositories { mavenCentral() }
-    dependencies { classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21") }
+    dependencies { classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0") }
 }
 
 plugins {
